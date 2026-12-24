@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+runs/
+outputs/
+*.pt
+*.pth
+*.pdf
+.DS_Store
+Thumbs.db
