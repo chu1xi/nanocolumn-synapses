@@ -1,6 +1,6 @@
 # Nanocolumn-inspired stochastic synapses
 
-[简体中文](README.zh-CN.md) · [Model](experiment.py) · [Per-seed summary](results/summary.json) · [Displacement experiment](misalignment_ablation.py)
+[简体中文](README.zh-CN.md) · [Report (PDF, Chinese)](report.pdf) · [Model](experiment.py) · [Per-seed summary](results/summary.json) · [Displacement experiment](misalignment_ablation.py)
 
 What can a neural network learn by moving receptor clusters within each connection? This PyTorch experiment gives every input connection three release sites and a fixed total receptor mass. The model learns where to place three equal clusters. A matched control keeps positions fixed and learns how to divide the same mass.
 

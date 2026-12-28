@@ -1,6 +1,6 @@
 # 突触纳米对齐启发的随机连接模型
 
-[English](README.md) · [模型代码](experiment.py) · [结果汇总](results/summary.json) · [位置干预](misalignment_ablation.py)
+[English](README.md) · [课程报告（PDF）](report.pdf) · [模型代码](experiment.py) · [结果汇总](results/summary.json) · [位置干预](misalignment_ablation.py)
 
 当受体总量固定时，学习受体簇的位置能带来多少收益？这项 PyTorch 实验让每个输入连接拥有三个释放位点和三个受体簇。位置模型移动等量受体簇，对照组则在三个固定位置之间重新分配受体。
 
