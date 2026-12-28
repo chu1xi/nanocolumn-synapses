@@ -69,4 +69,4 @@ The [displacement check](results/misalignment_results.json) shifts all three clu
 
 The geometric analogy follows [Tang et al. (2016)](https://doi.org/10.1038/nature19058) and [Ramsey et al. (2021)](https://doi.org/10.1126/sciadv.abf3126). The experiment evaluates a computational representation on handwritten digits. It makes no claim about the physical scale of receptor motion.
 
-The other two studies examine [which weights to slow down](https://github.com/chu1xi/er-inspired-plasticity) and [how long to defer an update](https://github.com/chu1xi/doublet-gated-learning).
+The other two studies examine [which weights to slow down](https://github.com/chu1xi/er-plasticity) and [how long to defer an update](https://github.com/chu1xi/time-dg).

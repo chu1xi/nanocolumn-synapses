@@ -67,4 +67,4 @@ python verify.py --rerun
 
 空间结构的设计受 [Tang 等人](https://doi.org/10.1038/nature19058)和 [Ramsey 等人](https://doi.org/10.1126/sciadv.abf3126)的研究启发。本项目考察这种连接结构在手写数字分类中的表现，不推断受体真实移动距离。
 
-同系列另两项实验考察[更新幅度](https://github.com/chu1xi/er-inspired-plasticity)和[更新时机](https://github.com/chu1xi/doublet-gated-learning)。
+同系列另两项实验考察[更新幅度](https://github.com/chu1xi/er-plasticity)和[更新时机](https://github.com/chu1xi/time-dg)。
